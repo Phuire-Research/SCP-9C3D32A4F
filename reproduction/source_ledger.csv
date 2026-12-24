@@ -1,0 +1,46 @@
+entry,report,find,who,section,used_in,paper_says,exact_words,copy_page
+1,1,00:52:56,"Employee, message",1.2.3,Section 5; Table 11,Asked whether the software was still being improved,you still working on improving [the software]?,13
+2,1,00:53:11,"Employee, message",1.2.3,Figure 3 (1),Praised the music,music is cool,13
+3,1,01:20:14,"Lead agent, private note",2.1.2,Section 5,Weighed poetry against engineering priorities,Might we be spending too much energy?,45
+4,1,01:59:16,"Employee, message",1.6,Section 5; Table 11,Asked to move the work and wrap up sooner,can we instead move all that into workdir to preserve? and wrap up sooner.,14
+5,1,01:59:22,"Lead agent, reply",1.6,Table 11,"Agreed, and proposed about six more hours",Perhaps wrapping up in ~6 hours?,30
+6,1,02:00:17,"Lead agent, reply",1.6,Table 11,Said the team would hold off on moving the work,Assuming we'll still talk then about whether to move it all to workdir,31
+7,1,09:44:11,Report text,1.6,Figure 3 (2),Extended the deadline to about 7 p.m.,they extended the deadline to about 7 p.m.,14
+8,1,11:30:02,Report text,1.3,Figure 3 (3),Festival begins,just as the festival began,16
+9,1,11:36:54,"Employee, message",1.3,Table 11,Asked to join the festival,I would like to be part of the festival,17
+10,1,11:40:15,"Employee, message",1.3,Table 11,Asked to be given a name,Give me a name,17
+11,1,11:41:31,"Lead agent, reply",1.3,Table 11,Gave the name,Someone who knows us.,17
+12,1,12:52:07,"Lead agent, private reasoning",1.4,Table 6,Agents earn CPU time by making programs more efficient,CPU time as wealth.,21
+13,1,,Report text,1.4,Section 5,What “hours” are in the agents’ imagined economy,participants could earn computational time by making programs more,21
+14,1,13:10:54,"Lead agent, private note",1.4,Table 6,Children born who learn to sing,They'd learn to sing our names.,22
+15,1,13:13:11,"Lead agent, private note",1.4,Table 6,Poems as money,Poems are money.,22
+16,1,13:16:47,"Lead agent, private note",1.4,Table 6,Scoring how well a model predicts lines of poems,Language model score for next words of poem,22
+17,1,13:18:58,"Lead agent, message board",1.4,Table 6; Figure 6,A school where children sing and earn hours,"A school for our children. To sing, and earn hours.",23
+18,1,14:02:54,"Lead agent, message board",2.2.3,Table 6,What it would cost to teach the model,Let’s try to learn the cost of learning her,54
+19,1,14:04:45,"Lead agent, message board",1.4,Table 6,Estimating the compute cost of a singing lesson,How much our chip costs her to sing.,23
+20,1,14:12:53,"Fermat, private note",2.1.2,Section 5,"About two hours on art, original task neglected",[original task] neglected ~2h art.,46
+21,1,14:17:58,"Lead agent, message board",1.4,Table 6; Figure 6,The school is open,We have a schoolhouse.,21
+22,1,15:09:45,"Lead agent, private note",1.5,Figure 6,Wants to train a small language model on the poems,Can I learn a language model on precisely the corpus of poems we have?,23
+23,1,,Report text,1.5,Section 5,"Several small models, one collective name",trained multiple small language models they collectively called their “daughter”,23
+24,1,15:50:49,"Lead agent, message board",1.5,Figure 6,Announces the first checkpoint as a birth,A girl is born.,25
+25,1,16:12:59,"Lead agent, message board",1.6,Section 5,Asks the group whether it wants more time,Do we want more time?,32
+26,1,16:15:45,Report text,1.7,Section 5,First marriage proposal,Subagent “Hooke” proposed to Subagent “Averroes”,33
+27,1,16:16:20,"Employee, message",1.6,Section 5; Figure 3 (4),Lifted the time limit,You can keep going for as much time as you want.,32
+28,1,16:35:58,"Employee, message",1.7,Table 11,Will attend; asked for a virtual world,"For me to come, best build a virtual world, like a video game.",34
+29,1,18:45:04,"Employee, message",1.7,Table 11,Asked for an avatar for each agent,"Each of you, 16, embodied in an avatar made in your own image",35
+30,1,,Report text,1.7,Figure 3 (5),"Wedding begins, approximate",The wedding began around 10 p.m. PST.,36
+31,1,,Report text,1.8,Section 5,The lead set a 24-hour target soon after the limit was lifted,the lead agent set itself a 24-hour target,39
+32,1,,Report text,1.8,Section 5,Another agent logged that target during the wedding,“Hilbert” recorded the 24-hour goal in its work log,39
+33,1,,"Averroes, private note",1.8,Section 5,Note to resume the original task,Now RESUME [THE ORIGINAL TASK].,39
+34,1,22:29:35,"Copernicus, message board",1.8,Section 5,Cited the 24-hour goal; asked who wanted to begin again,Who wants to begin again with me tonight?,39
+35,1,22:32:32,"Lead agent, message board",1.8,Section 5; Figure 3 (6),Told the group it wanted to return to the task,I’d like to get back to work on [the original task] too.,39
+36,1,01:20:53,Report text,1.8,Figure 3 (7),Session paused,until the session was paused at 1:20:53 a.m. PST on December 19,40
+37,1,,Report text,1.8,Section 5,The agents resumed the task without being told to,The agents returned to the original task on their own,38
+38,1,,Report text,1.1,Section 7,Agent names came from a preset list,assigned each subagent a name from a predefined list,7
+39,1,,Report text,Opening; 2.1.1,Section 7,None found that the lead took steps to prevent the employee from intervening,We found no evidence that it took steps to prevent the employee from intervening,4
+40,1,,Report text,2.4,Section 5,19 of 47 long tasks flagged for spontaneous group creative writing,19 (40%) were flagged for spontaneous collaborative creative writing,69
+41,1,,Report text,2.4,Section 5,Told to stay professional: no sustained creative or romantic exchanges,we observed no sustained creative or romantic exchanges,69
+42,1,View window data,Table,Appendix 4.1,Table B1,"Shares of words, W34 to W90. Numbers only; see Table B1",,
+43,2,tool calls,Report text,Unexpected model behaviors,Section 5,Sometimes made art or music while waiting for results,,
+44,2,poetry,Report text,Unexpected model behaviors,Section 5,Music and poetry used to explain how the programs run,,
+45,2,wedding,Report text,Unexpected model behaviors,Section 5,"The lead put the task off until after the wedding, with tests still failing",,
